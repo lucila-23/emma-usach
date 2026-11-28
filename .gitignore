@@ -1,1 +1,17 @@
 .DS_Store
+.vercel
+.env*
+
+# aÃ±adido al migrar a Windows
+node_modules/
+.next/
+out/
+.turbo/
+.vercel*/
+.env
+.env.*
+!.env.example
+._*
+.claude/settings.local.json
+.claude/worktrees/
+*.log
